@@ -1,0 +1,33 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "private": "true",
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "tsc-watch": "^7.2.0",
+        "typescript": "^5.9.3"
+    },
+    "scripts": {
+        "start": "tsc -b && node dist/index.js",
+        "dev": "tsc-watch --onSuccess \"node dist/index.js\"",
+        "build": "tsc -p"
+    },
+    "type": "module",
+    "main": "index.js",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "compilerOptions": {
+        "moduleResolution": "node",
+        "types": [
+            "node"
+        ],
+        "target": "ES2020",
+        "module": "CommonJS",
+        "esModuleInterop": true
+    },
+    "dependencies": {
+        "socket.io": "^4.8.1"
+    }
+}
